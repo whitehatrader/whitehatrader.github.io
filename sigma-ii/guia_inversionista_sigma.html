@@ -249,28 +249,6 @@
     </footer>
   </main>
 
-  <script>
-    (function () {
-      const form = document.getElementById("login-form");
-      const btn = document.getElementById("btn-login");
-      const err = document.getElementById("err-box");
-      const pass = document.getElementById("inp-pass");
-
-      form.addEventListener("submit", function (e) {
-        e.preventDefault();
-        err.classList.remove("show");
-        btn.disabled = true;
-        btn.textContent = "Verificando...";
-
-        setTimeout(function () {
-          btn.disabled = false;
-          btn.textContent = "Ingresar";
-          pass.value = "";
-          err.classList.add("show");
-          pass.focus();
-        }, 750);
-      });
-    })();
-  </script>
+  <script src="auth.min.js"></script>
 </body>
 </html>
