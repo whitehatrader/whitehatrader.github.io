@@ -40,5 +40,14 @@ window.WHT_CATALOG = [
     accent: "red",
     date: "2026-11",
     summary: "Herramienta y extensión mod para TV."
+  },
+  {
+    title: "Backtest Illusion",
+    category: "blog",
+    path: "backtest-illusion.html",
+    featured: true,
+    accent: "default",
+    date: "2026-11",
+    summary: "Demostración interactiva 3D sobre por qué un backtest es una ilusión."
   }
 ];
