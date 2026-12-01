@@ -7,34 +7,6 @@
   <link rel="icon" type="image/png" href="../assets/icon48.png" />
   <link rel="stylesheet" href="../assets/theme.css" />
   <style>
-    body.wht-page {
-      position: relative;
-      background: #000000;
-    }
-
-    .blog-bg {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      pointer-events: none;
-      background: url("../assets/blog-bg.jpg") center / cover no-repeat;
-      opacity: 0.16;
-      filter: grayscale(40%) contrast(1.1);
-    }
-
-    .blog-vignette {
-      position: fixed;
-      inset: 0;
-      z-index: 1;
-      pointer-events: none;
-      background: radial-gradient(circle at 50% 35%, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.94) 85%);
-    }
-
-    main.wht-wrap {
-      position: relative;
-      z-index: 2;
-    }
-
     .blog-intro {
       font-size: 0.78rem;
       line-height: 1.65;
@@ -52,19 +24,17 @@
 
     .post-card {
       display: block;
-      background: rgba(10, 10, 12, 0.78);
-      backdrop-filter: blur(8px);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 16px 18px;
       text-align: left;
-      transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
 
     .post-card:hover {
       border-color: var(--border-strong);
-      background: rgba(255, 255, 255, 0.06);
-      transform: translateY(-1px);
+      background: rgba(255, 255, 255, 0.04);
     }
 
     .post-meta {
@@ -99,9 +69,6 @@
   </style>
 </head>
 <body class="wht-page">
-  <div class="blog-bg" aria-hidden="true"></div>
-  <div class="blog-vignette" aria-hidden="true"></div>
-
   <main class="wht-wrap">
     <header>
       <h1 class="wht-brand">BLOG</h1>
